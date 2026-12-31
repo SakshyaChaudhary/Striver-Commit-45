@@ -1,30 +1,23 @@
 # 🚀 Striver's Commit 45 – DSA Challenge
 
-**45 Days of Consistency | C++ | Data Structures & Algorithms**
+**45 Days | DSA | C++ | Consistency**
 
-I'm participating in the **Commit 45 Challenge by Take U Forward (Striver)** to strengthen my problem-solving skills and prepare for technical placements.
+I'm participating in Striver's Commit 45 Challenge by Take U Forward to improve my problem-solving skills and strengthen my understanding of Data Structures and Algorithms.
 
-## 🎯 My Goals
-- Solve DSA problems consistently for 45 days.
-- Improve problem-solving and logical thinking.
-- Master important DSA concepts using C++.
-- Write clean and optimized code.
+### 🎯 Goals
+- Build consistency in problem-solving.
+- Strengthen DSA fundamentals.
+- Write clean and optimized C++ code.
+- Prepare for technical placements.
 
-## 🛠️ Tech Stack
-- Language: C++
-- Platform: LeetCode / Take U Forward
+### 💻 Tech Stack
+- **Language:** C++
+- **Practice:** LeetCode / Take U Forward
 
-## 📅 Daily Progress
+### 📂 Repository Structure
+Solutions are organized day-wise, with each folder containing the problems solved during that day.
 
-| Day | Problems Solved | Topics | Status |
-|:---:|:---:|:---|:---:|
-| 01 | - | - | ⏳ |
-| 02 | - | - | ⏳ |
-| 03 | - | - | ⏳ |
-| ... | ... | ... | ⏳ |
-| 45 | - | - | ⏳ |
+### 🔗 Challenge
+**#Commit45WithTUF**
 
-## 📌 Challenge Hashtag
-#Commit45WithTUF
-
-**Consistency over perfection. One day at a time! 💻🔥**
+*45 Days. Keep Learning. Keep Coding. Keep Growing. 🔥*
