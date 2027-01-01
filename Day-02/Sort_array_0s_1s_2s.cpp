@@ -1,0 +1,23 @@
+class Solution {
+public:
+    void sortZeroOneTwo(vector<int>& nums) {
+        //Dutch National Flag
+        int low=0;
+        int mid=0;
+        int high=nums.size()-1;
+        for(int i=0;i<nums.size();i++){
+            if(nums[mid]==0){
+                swap(nums[mid],nums[low]);
+                low++;
+                mid++;
+            }
+            else if(nums[mid]==1){
+                mid++;
+            }
+            else if(nums[mid]==2){
+                swap(nums[mid],nums[high]);
+                high--;
+            }
+        }        
+    }
+};
